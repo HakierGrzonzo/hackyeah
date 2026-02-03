@@ -4,7 +4,7 @@
   "description": "electron",
   "main": "index.js",
   "dependencies": {
-    "npm": "^8.3.0"
+    "npm": "^11.8.0"
   },
   "devDependencies": {
     "electron": "^16.0.4",
